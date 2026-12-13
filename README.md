@@ -8,14 +8,14 @@
 ## 1. Descripción del Proyecto
 Este proyecto simula el flujo transaccional de una plataforma de e-commerce y delivery (estilo Instacart). El objetivo es modelar una base de datos relacional normalizada, realizar la limpieza de datos y extraer indicadores clave de rendimiento (KPIs) para la toma de decisiones comerciales.
 
- # Contexto y preguntas de negocio
+ ### Contexto y preguntas de negocio
  Instacart busca optimizar el cross-selling (recomendar productos complementarios) y entender el comportamiento de compra de sus usuarios:
 
- *¿Quiénes son los clientes con mayor valor de compra acumulado?
- *¿Cómo evoluciona el volumen de ventas mes a mes?
- *¿Qué productos tienen baja rotación y están ocupando espacio de catálogo sin generar ingresos?
- *¿Cuáles son los artículos más pedidos dentro de cada departamento/categoría?
- *¿Qué productos suelen comprarse juntos en un mismo pedido?
+ * **¿Quiénes son los clientes con mayor valor de compra acumulado?
+ * **¿Cómo evoluciona el volumen de ventas mes a mes?
+ * **¿Qué productos tienen baja rotación y están ocupando espacio de catálogo sin generar ingresos?
+ * **¿Cuáles son los artículos más pedidos dentro de cada departamento/categoría?
+ * **¿Qué productos suelen comprarse juntos en un mismo pedido?
 
 
 ## 2. Modelo de Datos y Arquitectura
